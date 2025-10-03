@@ -59,5 +59,5 @@ Pelanggaran kebijakan dapat berakibat diskualifikasi, tindakan administratif, at
 ---
 
 ## 8. Kontak Pelaporan
-- Tim IT Keamanan: it-security@example.edu  
-- Dosen Pengampu: dhendra@example.edu
+- Tim IT Keamanan: dhendra marutho  
+- Dosen Pengampu: dhendra@unimus.ac.id

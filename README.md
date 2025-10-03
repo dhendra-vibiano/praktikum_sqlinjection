@@ -1,6 +1,6 @@
 # Praktikum: SQL Injection (SQLi) — Demo & Materi
 **Repo:** dhendra-vibiano/praktikum_sqlinjection  
-**Pemilik / Dosen:** Dhendra Vibiano
+**Pemilik / Dosen:** Dhendra Marutho
 
 > Repo ini berisi materi praktikum terkait SQL Injection (teori + contoh kode).  
 > **Penting:** beberapa file bersifat *deliberately vulnerable* untuk tujuan pembelajaran (hanya untuk lab terisolasi). Baca `ETHICS.md` sebelum menjalankan.
